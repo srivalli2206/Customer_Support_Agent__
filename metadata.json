@@ -1,0 +1,8 @@
+{
+  "name": "SupportMind AI",
+  "description": "The Customer Support Agent That Never Forgets — persistent customer memory powered by Hindsight by Vectorize and Meta Llama via OpenRouter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
